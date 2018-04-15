@@ -1,7 +1,7 @@
-== IPT Course [http://iproduct.org/en/courses/spring-mvc-rest/ Introduction to Spring 5] ==
+== IPT Course: [http://iproduct.org/en/courses/spring-mvc-rest/ Introduction to Spring 5] ==
 == Hibernate, Spring MVC, WebFlux & REST ==
 
 === Presentations ===
 
-# [http://iproduct.org/wp-content/uploads/2018/04/Angular_Typescript_Iliev_2018_01.pdf Presentations 1: Introduction to TypeScript]
+# [http://iproduct.org/wp-content/uploads/2018/04/Spring_2018_1.pdf Presentations 1: Introduction to Spring 5]
 
