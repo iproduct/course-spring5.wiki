@@ -4,7 +4,6 @@
 === Presentations ===
 
 # [http://iproduct.org/wp-content/uploads/2018/04/Spring_2018_1.pdf Presentations 1: Introduction to Spring 5]
-# [http://iproduct.org/wp-content/uploads/2018/04/Spring_2018_2.pdf Presentations 2: Inversion of Control (IoC) 
-and Dependency Injection (DI) in Spring]
+# [http://iproduct.org/wp-content/uploads/2018/04/Spring_2018_2.pdf Presentations 2: Inversion of Control (IoC) and Dependency Injection (DI) in Spring]
 
 
