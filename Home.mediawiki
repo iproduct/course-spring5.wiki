@@ -9,7 +9,7 @@
 # [http://iproduct.org/wp-content/uploads/2018/08/Spring_2018_3_2.pdf Presentation 3 - part 2: Spring Web MVC]
 # [http://iproduct.org/wp-content/uploads/2018/08/Spring_2018_4.pdf Presentation 4: SpEL, AOP, Events]
 # [http://iproduct.org/wp-content/uploads/2018/08/Spring_2018_5.pdf Presentation 5: Spring JDBC Support. ORM. Transactions. Hibernate. JPA]
-[http://iproduct.org/wp-content/uploads/2018/05/Spring_2018_5.pdf Presentation 6: Spring 5 WebFlux]
+# [http://iproduct.org/wp-content/uploads/2018/08/Spring_2018_7.pdf Presentation 6: Reactive Services with Spring 5 WebFlux]
 
 
 
