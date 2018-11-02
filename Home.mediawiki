@@ -1,6 +1,13 @@
 == IPT Course: [http://iproduct.org/en/courses/spring-mvc-rest/ Introduction to Spring 5] ==
 == Hibernate, Spring MVC, WebFlux & REST ==
 
+=== Course Evaluation Criteria ===
+# [https://docs.google.com/document/d/1kyuW5Yd6I43N44dakUqOBM7CscWOdyykmqhEjS3kkHo/edit?usp=sharing Practical Exam Evaluation Criteria as .DOCX document in Google Docs (read only)]
+
+# [ https://docs.google.com/document/d/1aZtPP3mraG5evEAZxLR9Uu0vsEnIad8nXcFKwRG055I/edit?usp=sharing Project Summary - example template] - necessary to be discussed face-to-face with instructor during classes.
+
+'''IMPORTANT''': All course participants should submit project proposal, structured according to provided template, by email to the instructor for approval, prior to exam date.
+
 === Presentations ===
 
 # [http://iproduct.org/wp-content/uploads/2018/04/Spring_2018_1.pdf Presentation 1: Introduction to Spring 5]
