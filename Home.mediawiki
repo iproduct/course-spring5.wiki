@@ -2,7 +2,7 @@
 == Hibernate, Spring MVC, WebFlux & REST ==
 
 === Course Program ===
-# [https://drive.google.com/file/d/13sswXdG-GOvZjgMLylWf9sKaGC8Woxdj/view?usp=sharing FMI Course Program: Web Application and Service Development with Spring Framework v5 [PDF]]
+# [https://drive.google.com/file/d/1I5axcrzhDRyPBazvs8i35L7YFhY5UGBw/view?usp=sharing FMI Course Program: Web Application and Service Development with Spring Framework v5 [PDF]]
 
 
 === Course Projects ===
