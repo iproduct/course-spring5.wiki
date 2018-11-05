@@ -4,6 +4,8 @@
 === Course Program ===
 # [https://drive.google.com/file/d/1I5axcrzhDRyPBazvs8i35L7YFhY5UGBw/view?usp=sharing FMI Course Program: Web Application and Service Development with Spring Framework v5 [PDF]]
 
+'''Instructor: Trayan Iliev'''<br>
+'''E-mail: t_iliev@ fmi.uni-sofia.bg'''
 
 === Course Projects ===
 # [https://docs.google.com/document/d/101cAnvKTb1wHgZHycW5cqhJl66ILiClV2QOWUy8EwNY/edit?usp=sharing Project Evaluation Criteria as .DOCX document in Google Docs (read only)]
