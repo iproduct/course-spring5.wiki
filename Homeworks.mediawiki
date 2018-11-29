@@ -19,7 +19,7 @@
 #* дата на публикуване; 
 #* заглавие; 
 #* автор; 
-#* текст - с поддръжка на Markdown;
+#* текст - с поддръжка на Markdown (напр. [https://github.com/atlassian/commonmark-java] или [https://github.com/vsch/flexmark-java]);
 #* ключови думи - tags;
 #* изображение (file upload handled by your app);
 #* статус - активен (по подразбиране) или неактивен.
