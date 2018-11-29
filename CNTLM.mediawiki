@@ -1,8 +1,0 @@
-=CNTLM Environment Variables =
-
-Go to https://wiki.bosch-si.com
-Login with your bosch username and password (which you use to login to your laptop)
-Search for CNTLM, click first article and follow the steps
-
-GRADLE_OPTS
--Dhttp.proxyHost=127.0.0.1 -Dhttp.proxyPort=3128 -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=3128
