@@ -1,9 +1,9 @@
 {| 
 |===Table of Contents===
 |- 
-|* [https://github.com/iproduct/course-node-express-react/wiki/Homeworks#%D0%97%D0%B0%D0%B4%D0%B0%D1%87%D0%B0-1-simple-blogging Задача 1: Simple Blogging]
+|* [https://github.com/iproduct/course-spring5/wiki/Homeworks#%D0%97%D0%B0%D0%B4%D0%B0%D1%87%D0%B0-1-simple-blogging Задача 1: Simple Blogging]
 |-
-|* [https://github.com/iproduct/course-node-express-react/wiki/Homeworks#%D0%97%D0%B0%D0%B4%D0%B0%D1%87%D0%B0-2-simple-blogger-rest-api Задача 2: Blogger REST API]
+|* [https://github.com/iproduct/course-spring5/wiki/Homeworks#%D0%97%D0%B0%D0%B4%D0%B0%D1%87%D0%B0-2-simple-blogger-rest-api Задача 2: Blogger REST API]
 |}
 
 == Homework Problems (Задачи за домашно) ==
