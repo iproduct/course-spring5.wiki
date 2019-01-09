@@ -23,13 +23,9 @@
 #* ключови думи - tags;
 #* изображение (file upload handled by your app);
 #* статус - активен (по подразбиране) или неактивен.
-
 # Извеждане на последните 15 блог поста, с възможност за филтриране по статус на поста, в съкратен (summary) формат (до 150 символа), сортирани (обратно - descending) по дата на публикуване ''(10 точки)''.
-
 # Извежда списък на всички публикации, като до всяка публикация се извеждат бутон за редактиране и бутон за изтриване на публикацията, който да активира съответната функционалност (редактиране в нов изглед - view или изтриване)  ''(10 точки)''.
-
 # Server-side рутиране между отделните изгледи (views) описани в предишните точки с помощта на меню''(10 точки)''.
-
 # За запазване на даннните (постовете) да се използва база от данни ''MongoDB'' ''(10 точки)''.
 
 ''Максимален брой точки: 50.''
@@ -37,64 +33,52 @@
 ===Задача 2: Blogger REST API===
 ''(5% от крайната оценка)''
 
-Да се реализира с ''Node.js'' (евентуално + ''Express.js'') уеб услуга в стил ''Representational State Transfer (REST API)'' за клиентското (браузър) приложение от ''Задача 1: Simple Blogging''. Реализираната REST API уеб услуга следва да предлага ''Create-Read-Update-Delete (CRUD)'' функционалност за блог постовете от Задача 1. Реализацията трябва да бъде съобразена с препоръките и изискванията на REST архитектурния стил и HTTP 1.1 стандарта на W3C, както и препоръките за реализация на REST ресурси, разгледано по-време на лекции. Ето някои (неизчерпателни) упътвания:
+Да се реализира със ''Spring 5 платформа'' уеб услуга - Blogger REST API в стил ''Representational State Transfer (REST API)''. Реализираната REST API уеб услуга следва да предлага ''Create-Read-Update-Delete (CRUD)'' функционалност за ''блог постовете'' от Задача 1, както и за ''управление на потребителите''. 
+* Post - с атрибути: идентификатор, дата на публикуване, заглавие, автор, текст, ключови думи - tags, URL на изображение, статус - активен по подразбиране или неактивен;
+* User - с атрибути: идентификатор, име, фамилия, e-mail, парола, URL на снимка на потребителя.
+
+Реализацията трябва да бъде съобразена с препоръките и изискванията на REST архитектурния стил и HTTP 1.1 стандарта на W3C, както и препоръките за реализация на REST ресурси, разгледано по-време на лекции.
 
 # Реализирайте '''collection level resource''': '''/api/posts''', към който отиват ''collection GET (GET all posts)'' и ''POST'' заявките. В отоговор на POST заявка следва REST endpoint-a да върне HTTP статус: ''201 Created'' с header ''Location'', който да връща ''individual level resource URI'' на новосъздадения ресурс - напр: ''/api/posts/16'', ако новият ресурс има ID=16. ''(15 точки)''
 # Реализирайте '''individual level resource''': '''/api/posts/:postId''', към който отиват ''read (GET)'', ''update (PUT)'' и ''delete (DELETE)'' заявките. ''(15 точки)''
 # Не забравяйте да върнете подходящ статус код при възникване на грешка към уеб клиента, в зависимост от вида на грешката (4XX или 5XX). ''(10 точки)''
 
+{| class="wikitable"
 |- 
-|* Resource 
-|* Description
-|* URI Template
+| Resource 
+| Description
+| URI Template
+
+|-
+| Users
+| GET User Data for all users, and POST new User Data (Id is auto-filled by the API and modified entity is returned as result from POST request). Available only for Administrators.
+| /api/users
+
+|-
+| User
+| GET, PUT, DELETE User Data for User with specified userId
+| /api/users/{userId}
+
+|-
+| Login
+| POST User Credentials (e-mail address and password) and receive a valid Security Token to use in subsequent API requests.
+| /api/login
+
+|-
+| Logout
+| POST a logout request for ending the active session with Blogger API, and invalidating the issued Security Token.
+| /api/logout
+
+|-
+| Posts
+| GET Blog Posts (according to User's Role and identity) and POST new Blog Post (Id is auto-filled by the API and modified entity is returned as result from POST request).
+| /api/posts
+
+|-
+| Post
+| GET, PUT, DELETE Post Data (including Questions and Answers) for Post with specified postId.
+/api/posts/{postId}
+
 |}
 
-Users
-
-GET User Data for all users, and POST new User Data (Id is auto-filled by OKTS and modified entity is returned as result from POST request). Available only for Administrators.
-/api/users
-User
-
-GET, PUT, DELETE User Data for User with specified userId, according to restrictions decribed in UCs.
-/api/users/{userId}
-Login
-
-POST User Credentials (e-mail address and password) and receive a valid Security Token to use in subsequent API requests.
-/api/login
-Logout
-
-POST a logout request for ending the active session with OKTS, and invalidating the issued Security Token.
-/api/logout
-Student Groups
-
-GET Student Groups, and POST new Student Group (Id is auto-filled by OKTS and modified entity is returned as result from POST request), according to User's Role and identity security restrictions.
-/api/groups
-Student Group
-
-GET, PUT, DELETE Student Group (including assigned students) for Student Group with specified groupId.
-/api/groups/{groupId}
-Tests
-
-GET users (according to User's Role and identity) and POST new Test (Id is auto-filled by OKTS and modified entity is returned as result from POST request).
-/api/tests
-Test
-
-GET, PUT, DELETE Test Data (including Questions and Answers) for Test with specified testId.
-/api/tests/{testId}
-Test Results 
-
-GET Test Results (according to User's Role and identity) ) for Test with specified testId, and POST new Test Result (Id is auto-filled by OKTS and modified entity is returned as result from POST request).
-/api/tests/{testId}/results
-Test Result
-
-GET, PUT, DELETE Test Result (according to User's Role and identity) for Test with specified testId and Test Result with specified testResultId.
-/api/tests/{testId}/results/{testResultId}/
-Active Tests
-
-SSE event streaming of Students’ progress on currently active Tests (separate event pushed for each Question Answer), according to User's Role and identity security restrictions.
-/api/active-tests
-
-
-
-
-''Максимален брой точки: 40.''
+''Максимален брой точки: 50.''
