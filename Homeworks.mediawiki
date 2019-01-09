@@ -70,7 +70,7 @@
 
 |-
 | Logout
-| POST a logout заявка за приключване на активната сесия с Blogger API и инвалидиране на активния Security Token.
+| POST logout заявка за приключване на активната сесия с Blogger API и инвалидиране на активния Security Token.
 | /api/logout
 | 5 точки
 
