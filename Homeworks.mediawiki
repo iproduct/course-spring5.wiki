@@ -82,15 +82,15 @@
 
 |-
 | Post
-| GET, PUT, DELETE Post Data (including Questions and Answers) за Post с посочено postId. Потребителят с роля Blogger може да модифицира и изтрива само своите постове.
+| GET, PUT, DELETE Post Data за Post с посочено postId. Потребителят с роля Blogger може да модифицира и изтрива само своите постове.
 | /api/posts/{postId}
 | 10 точки
 
 |}
 
 Упътване:
-# Реализирайте '''collection level resources''': '''/api/posts''' и '''/api/users''', към който отиват ''collection GET '' и ''POST'' заявките. В отоговор на POST заявка следва REST endpoint-a да върне HTTP статус: ''201 Created'' с header ''Location'', който да връща ''individual level resource URI'' на новосъздадения ресурс - напр: ''/api/posts/16'', ако новият ресурс има ID=16.
-# Реализирайте '''individual level resource''': '''/api/posts/{postId}''' и '''/api/users/{userId}''', към който отиват ''read (GET)'', ''update (PUT)'' и ''delete (DELETE)'' заявките.
-# Не забравяйте да върнете подходящ статус код при възникване на грешка към уеб клиента, в зависимост от вида на грешката (4XX или 5XX) - необходимо за получаване на пълните точки по всяко подусловие.
+# Реализирайте '''collection level resources''': '''/api/posts''' и '''/api/users''', към които отиват ''collection GET '' и ''POST'' заявките. В отоговор на POST заявка следва REST endpoint-a да върне HTTP статус: ''201 Created'' с header ''Location'', който да връща ''individual level resource URI'' на новосъздадения ресурс - напр: ''/api/posts/16'', ако новият ресурс има ID=16.
+# Реализирайте '''individual level resource''': '''/api/posts/{postId}''' и '''/api/users/{userId}''', към които отиват ''read (GET)'', ''update (PUT)'' и ''delete (DELETE)'' заявките.
+# Не забравяйте да върнете подходящ статус код при възникване на грешка към уеб клиента, в зависимост от вида на грешката (4XX или 5XX) - необходимо е за получаване на пълните точки по всяко от подусловията.
 
 ''Максимален брой точки: 50.''
