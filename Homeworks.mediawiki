@@ -43,4 +43,58 @@
 # Реализирайте '''individual level resource''': '''/api/posts/:postId''', към който отиват ''read (GET)'', ''update (PUT)'' и ''delete (DELETE)'' заявките. ''(15 точки)''
 # Не забравяйте да върнете подходящ статус код при възникване на грешка към уеб клиента, в зависимост от вида на грешката (4XX или 5XX). ''(10 точки)''
 
+|- 
+|* Resource 
+|* Description
+|* URI Template
+|}
+
+Users
+
+GET User Data for all users, and POST new User Data (Id is auto-filled by OKTS and modified entity is returned as result from POST request). Available only for Administrators.
+/api/users
+User
+
+GET, PUT, DELETE User Data for User with specified userId, according to restrictions decribed in UCs.
+/api/users/{userId}
+Login
+
+POST User Credentials (e-mail address and password) and receive a valid Security Token to use in subsequent API requests.
+/api/login
+Logout
+
+POST a logout request for ending the active session with OKTS, and invalidating the issued Security Token.
+/api/logout
+Student Groups
+
+GET Student Groups, and POST new Student Group (Id is auto-filled by OKTS and modified entity is returned as result from POST request), according to User's Role and identity security restrictions.
+/api/groups
+Student Group
+
+GET, PUT, DELETE Student Group (including assigned students) for Student Group with specified groupId.
+/api/groups/{groupId}
+Tests
+
+GET users (according to User's Role and identity) and POST new Test (Id is auto-filled by OKTS and modified entity is returned as result from POST request).
+/api/tests
+Test
+
+GET, PUT, DELETE Test Data (including Questions and Answers) for Test with specified testId.
+/api/tests/{testId}
+Test Results 
+
+GET Test Results (according to User's Role and identity) ) for Test with specified testId, and POST new Test Result (Id is auto-filled by OKTS and modified entity is returned as result from POST request).
+/api/tests/{testId}/results
+Test Result
+
+GET, PUT, DELETE Test Result (according to User's Role and identity) for Test with specified testId and Test Result with specified testResultId.
+/api/tests/{testId}/results/{testResultId}/
+Active Tests
+
+SSE event streaming of Students’ progress on currently active Tests (separate event pushed for each Question Answer), according to User's Role and identity security restrictions.
+/api/active-tests
+
+
+
+
 ''Максимален брой точки: 40.''
