@@ -33,52 +33,63 @@
 ===Задача 2: Blogger REST API===
 ''(5% от крайната оценка)''
 
-Да се реализира със ''Spring 5 платформа'' уеб услуга - Blogger REST API в стил ''Representational State Transfer (REST API)''. Реализираната REST API уеб услуга следва да предлага ''Create-Read-Update-Delete (CRUD)'' функционалност за ''блог постовете'' от Задача 1, както и за ''управление на потребителите''. 
+Да се реализира със ''Spring 5 платформа'' уеб услуга - Blogger REST API в стил ''Representational State Transfer (REST API)''. Реализираната REST услуга следва да предлага ''Create-Read-Update-Delete (CRUD)'' функционалност за ''блог постовете'' от Задача 1, както и за ''управление на потребителите'':
 * Post - с атрибути: идентификатор, дата на публикуване, заглавие, автор, текст, ключови думи - tags, URL на изображение, статус - активен по подразбиране или неактивен;
-* User - с атрибути: идентификатор, име, фамилия, e-mail, парола, URL на снимка на потребителя.
+* User - с атрибути: идентификатор, име, фамилия, e-mail, парола, роля (Administrator или Blogger), URL на снимка на потребителя.
 
 Реализацията трябва да бъде съобразена с препоръките и изискванията на REST архитектурния стил и HTTP 1.1 стандарта на W3C, както и препоръките за реализация на REST ресурси, разгледано по-време на лекции.
 
-# Реализирайте '''collection level resource''': '''/api/posts''', към който отиват ''collection GET (GET all posts)'' и ''POST'' заявките. В отоговор на POST заявка следва REST endpoint-a да върне HTTP статус: ''201 Created'' с header ''Location'', който да връща ''individual level resource URI'' на новосъздадения ресурс - напр: ''/api/posts/16'', ако новият ресурс има ID=16. ''(15 точки)''
-# Реализирайте '''individual level resource''': '''/api/posts/:postId''', към който отиват ''read (GET)'', ''update (PUT)'' и ''delete (DELETE)'' заявките. ''(15 точки)''
-# Не забравяйте да върнете подходящ статус код при възникване на грешка към уеб клиента, в зависимост от вида на грешката (4XX или 5XX). ''(10 точки)''
+Следва да бъдат реализирани следните REST уеб ресурси:
 
 {| class="wikitable"
 |- 
-| Resource 
-| Description
-| URI Template
+| Ресурс
+| Описание
+| URI темплейт
+| Точки
 
 |-
 | Users
-| GET User Data for all users, and POST new User Data (Id is auto-filled by the API and modified entity is returned as result from POST request). Available only for Administrators.
+| GET данни за всички потребители, и POST данни за нов потребител (Id се попълва автоматично от API и модифицираните данни за създадения потребител се връщат като резултат на POST заявката). Достъпно само за администратори (с роля Administrator).
 | /api/users
+| 5 точки
 
 |-
 | User
-| GET, PUT, DELETE User Data for User with specified userId
+| GET, PUT, DELETE данни за потребител с дадено userId
 | /api/users/{userId}
+| 5 точки
 
 |-
 | Login
-| POST User Credentials (e-mail address and password) and receive a valid Security Token to use in subsequent API requests.
+| POST User Credentials (e-mail и парола) и получаване на валиден Security Token за използване при последващи API заявки (например под формата на Cookie).
 | /api/login
+| 5 точки
 
 |-
 | Logout
-| POST a logout request for ending the active session with Blogger API, and invalidating the issued Security Token.
+| POST a logout заявка за приключване на активната сесия с Blogger API и инвалидиране на активния Security Token.
 | /api/logout
+| 5 точки
 
 |-
 | Posts
-| GET Blog Posts (according to User's Role and identity) and POST new Blog Post (Id is auto-filled by the API and modified entity is returned as result from POST request).
+| GET Posts и POST нов Post (Id се попълва автоматично от API и модифицираните данни за създадения Blog Post се връщат като резултат на POST заявката).
 | /api/posts
+| 5 точки
 
 |-
 | Post
-| GET, PUT, DELETE Post Data (including Questions and Answers) for Post with specified postId.
+| GET, PUT, DELETE Post Data (including Questions and Answers) за Post с посочено postId. Потребителят (с роля User) може да модифицира и изтрива само своите постове.
 /api/posts/{postId}
+| 5 точки
 
 |}
+
+Упътвания:
+# Реализирайте '''collection level resources''': '''/api/posts''' и '''/api/users''', към който отиват ''collection GET '' и ''POST'' заявките. В отоговор на POST заявка следва REST endpoint-a да върне HTTP статус: ''201 Created'' с header ''Location'', който да връща ''individual level resource URI'' на новосъздадения ресурс - напр: ''/api/posts/16'', ако новият ресурс има ID=16.
+# Реализирайте '''individual level resource''': '''/api/posts/{postId}''' и '''/api/users/{userId}''', към който отиват ''read (GET)'', ''update (PUT)'' и ''delete (DELETE)'' заявките.
+# Не забравяйте да върнете подходящ статус код при възникване на грешка към уеб клиента, в зависимост от вида на грешката (4XX или 5XX).
+
 
 ''Максимален брой точки: 50.''
