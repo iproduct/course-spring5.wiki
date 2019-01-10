@@ -26,7 +26,7 @@
 |'''Written Exam (Test)''' - 45% of the final grade (test result >= 3.00 is necessary to go to Final Exam - project presentation)
 
 |- 
-|To be agreed, Winter Session 2019, Room 314 FMI
+|12 February, 2019, Room 314 FMI
 
 |'''Final Exam - Course project presentation''' <br>(Project + Documentation + .PPT Presentation) - 45% of the final grade.
 |}
