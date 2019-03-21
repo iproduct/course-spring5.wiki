@@ -43,7 +43,6 @@
 
 # [https://docs.google.com/spreadsheets/d/17Ucbut_PpHiah84aBMSNbiEX-dnN54L1oj2KSfbfZVw/edit?usp=sharing Spreadsheet for proposing course project using pseudonym]
 
-https://docs.google.com/spreadsheets/d/17Ucbut_PpHiah84aBMSNbiEX-dnN54L1oj2KSfbfZVw/edit?usp=sharing
 
 === Presentations ===
 
