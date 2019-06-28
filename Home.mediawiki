@@ -57,6 +57,7 @@
 
 === Additional Materials ===
 [https://www.baeldung.com/hibernate-save-persist-update-merge-saveorupdate Difference between HibernateSession's ''save, persist, update, merge, saveOrUpdate'' methods]
+[https://vladmihalcea.com/jpa-persist-merge-hibernate-save-update-saveorupdate/ How do JPA persist, merge and Hibernate save, update, saveOrUpdate methods work]
 
 
 
