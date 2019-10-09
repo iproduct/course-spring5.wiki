@@ -33,6 +33,8 @@
 
 '''IMPORTANT''': All course participants should submit project proposal to the instructor for approval, structured according to provided template, after face-to-face discussion during labs, prior to exam date.
 
+'''''Course Spring FMI'': All candidates that have completed the entry test have been accepted in the course. There will be two groups for the labs.'''
+
 === Course Program ===
 # [https://drive.google.com/file/d/13sswXdG-GOvZjgMLylWf9sKaGC8Woxdj/view?usp=sharing FMI Course Program: Web Application and Service Development with Spring Framework v5 [PDF]]
 
