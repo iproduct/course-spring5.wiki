@@ -51,7 +51,7 @@
 '''''Course Spring FMI'': All candidates that have completed the entry test have been accepted in the course. There will be two groups for the labs.'''
 
 === Course Program ===
-# [https://drive.google.com/file/d/13sswXdG-GOvZjgMLylWf9sKaGC8Woxdj/view?usp=sharing FMI Course Program: Web Application and Service Development with Spring Framework v5 [PDF]]
+# [https://drive.google.com/file/d/1oaGymitisci6IrPqNwMD-l4hWW8qlZOz/view?usp=sharing FMI Course Program: Web Application and Service Development with Spring Framework v5 [PDF]]
 
 === Course Projects ===
 # [https://docs.google.com/document/d/101cAnvKTb1wHgZHycW5cqhJl66ILiClV2QOWUy8EwNY/edit?usp=sharing Project Evaluation Criteria as .DOCX document in Google Docs (read only)]
