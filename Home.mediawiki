@@ -11,22 +11,27 @@
 ! Due Date
 ! Deliverable
 |- 
-|14 November, 2018 (Wed)
+|23 October, 2019 (Wed)
 
 |Project Summary
 
 |- 
-|16 January, 2019 (Wed)
+|6 November, 2019 (Wed)
 
-|Homeworks 1 and 2 Solutions Demonstration (10% of the final grade)
+|Homeworks 1 Solution Demonstration (5% of the final grade)
 
 |- 
-|16 January, 2019 (Wed), 18.15h, Room 314 FMI
+|8 January, 2020 (Wed)
+
+|Homeworks 2 Solution Demonstration (5% of the final grade)
+
+|- 
+|15 January, 2020 (Wed), 18.15h, Room 314 FMI
 
 |'''Written Exam (Test)''' - 45% of the final grade (test result >= 3.00 is necessary to go to Final Exam - project presentation)
 
 |- 
-|12 February, 2019, Room 314 FMI
+|To be announced, Room 314 FMI
 
 |'''Final Exam - Course project presentation''' <br>(Project + Documentation + .PPT Presentation) - 45% of the final grade.
 |}
