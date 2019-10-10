@@ -38,12 +38,12 @@
 |- 
 |15 January, 2020 (Wed), 18.15h
 
-|'''Written Exam (Test)''' - 45% of the final grade (test result >= 3.00 is necessary to go to Final Exam - project presentation)
+|'''Written Exam (Test)''' - 40% of the final grade (test result >= 3.00 is necessary to go to Final Exam - project presentation)
 
 |- 
 |To be announced, Room 314 FMI
 
-|'''Final Exam - Course project presentation''' <br>(Project + Documentation + .PPT Presentation) - 45% of the final grade.
+|'''Final Exam - Course project presentation''' <br>(Project + Documentation + .PPT Presentation) - 40% of the final grade.
 |}
 
 '''IMPORTANT''': All course participants should submit project proposal to the instructor for approval, structured according to provided template, after face-to-face discussion during labs, prior to exam date.
