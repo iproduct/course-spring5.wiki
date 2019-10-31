@@ -16,14 +16,15 @@
 |Project Summary
 
 |- 
-|20 November, 2019 (Wed)
-
-|Homeworks 1 Solution Demonstration (5% of the final grade)
-
-|- 
 | 13 November, 2019 (Wed)
 
 |Problem 1 - problem solving during class (5% of the final grade)
+
+
+|- 
+|20 November, 2019 (Wed)
+
+|Homeworks 1 Solution Demonstration (5% of the final grade)
 
 |- 
 |8 January, 2020 (Wed)
