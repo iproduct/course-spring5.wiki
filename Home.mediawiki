@@ -32,7 +32,7 @@
 |Homeworks 2 Solution Demonstration (10% of the final grade)
 
 |- 
-|15 January, 2020 (Wed), 19.00h, 101 Room
+|15 January, 2020 (Wed), 19.00h, Room 101 FMI
 
 |'''Written Exam (Test)''' - 40% of the final grade (test result >= 3.00 is necessary to go to Final Exam - project presentation)
 
@@ -65,7 +65,7 @@
 # [https://github.com/iproduct/course-spring5/blob/master/docs/Spring_2018_3_2.pdf Presentation 3 - part 2: Spring Web MVC]
 # [http://iproduct.org/wp-content/uploads/2019/03/Spring_2018_3_3.pdf Presentation 3 - part 3: Bean Validation 2.0]
 # [http://iproduct.org/wp-content/uploads/2018/08/Spring_2018_4.pdf Presentation 4: SpEL, AOP, Events]
-# [http://iproduct.org/wp-content/uploads/2018/09/Spring_2018_5.pdf Presentation 5: Spring JDBC Support. ORM. Transactions. Hibernate. JPA]
+# [https://github.com/iproduct/course-spring5/blob/master/docs/Spring_2018_5.pdf Presentation 5: Spring JDBC Support. ORM. Transactions. Hibernate. JPA]
 # [http://iproduct.org/wp-content/uploads/2018/08/Spring_2018_7.pdf Presentation 6: Reactive Services with Spring 5 WebFlux]
 
 === Additional Materials ===
