@@ -41,10 +41,14 @@
 
 |'''Final Exam - Course project presentation''' <br>(Project + Documentation + .PPT Presentation) - 40% of the final grade.
 |}
-
 '''IMPORTANT''': All course participants should submit project proposal to the instructor for approval, structured according to provided template, after face-to-face discussion during labs, prior to exam date.
 
 '''''Course Spring FMI'': All candidates that have completed the entry test have been accepted in the course. There will be two groups for the labs.'''
+
+=== NEW!!! ===
+'''Please reserve a slot for course project presentation  (12 February, 2020) in the following table: [https://docs.google.com/spreadsheets/d/1bxd6snqe_mW22FDnMZaFXg5OaCGj2uZycf8gNmxOLG4/edit?usp=sharing Exam time slot reservation table in Google Docs].'''
+
+
 
 === Course Program ===
 # [https://drive.google.com/file/d/1oaGymitisci6IrPqNwMD-l4hWW8qlZOz/view?usp=sharing FMI Course Program: Web Application and Service Development with Spring Framework v5 [PDF]]
